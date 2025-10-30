@@ -1,0 +1,92 @@
+login as: ec2-user
+Authenticating with public key "Gayathri"
+   ,     #_
+   ~\_  ####_        Amazon Linux 2023
+  ~~  \_#####\
+  ~~     \###|
+  ~~       \#/ ___   https://aws.amazon.com/linux/amazon-linux-2023
+   ~~       V~' '->
+    ~~~         /
+      ~~._.   _/
+         _/ _/
+       _/m/'
+[ec2-user@ip-172-31-26-32 ~]$ mkdir gayathri
+[ec2-user@ip-172-31-26-32 ~]$ cd gayathri
+[ec2-user@ip-172-31-26-32 gayathri]$ ls
+[ec2-user@ip-172-31-26-32 gayathri]$ cat > gayathri
+gayathri is the believer of God. i found eternal life.[ec2-user@ip-172-31-26-32 gayathri]$ cat >> gayathri
+[ec2-user@ip-172-31-26-32 gayathri]$ happy life never died
+-bash: happy: command not found
+[ec2-user@ip-172-31-26-32 gayathri]$ happy life
+-bash: happy: command not found
+[ec2-user@ip-172-31-26-32 gayathri]$ cat >> gayathri
+joy
+[ec2-user@ip-172-31-26-32 gayathri]$ cat gayathri
+gayathri is the believer of God. i found eternal life.joy
+[ec2-user@ip-172-31-26-32 gayathri]$ cat > pavani
+she is good.
+[ec2-user@ip-172-31-26-32 gayathri]$ cat >> pavani
+girl
+[ec2-user@ip-172-31-26-32 gayathri]$ cat pavani
+she is good.
+girl
+[ec2-user@ip-172-31-26-32 gayathri]$ cat gayathri pavani > friends
+[ec2-user@ip-172-31-26-32 gayathri]$ cat friends
+gayathri is the believer of God. i found eternal life.joy
+she is good.
+girl
+[ec2-user@ip-172-31-26-32 gayathri]$ ls
+friends  gayathri  pavani
+[ec2-user@ip-172-31-26-32 gayathri]$ cat > h1
+hi
+hello
+[ec2-user@ip-172-31-26-32 gayathri]$ cat >> hi
+everyone
+[ec2-user@ip-172-31-26-32 gayathri]$ cat h1
+hi
+hello
+[ec2-user@ip-172-31-26-32 gayathri]$ cat >> h1
+everyone
+[ec2-user@ip-172-31-26-32 gayathri]$ cat h1
+hi
+hello
+everyone
+[ec2-user@ip-172-31-26-32 gayathri]$ ls
+friends  gayathri  h1  hi  pavani
+[ec2-user@ip-172-31-26-32 gayathri]$ cat > h2
+have a nice day
+[ec2-user@ip-172-31-26-32 gayathri]$ cat >> h2
+all are enjoying
+[ec2-user@ip-172-31-26-32 gayathri]$ cat h2
+have a nice day
+all are enjoying
+[ec2-user@ip-172-31-26-32 gayathri]$ cp h1 h2
+[ec2-user@ip-172-31-26-32 gayathri]$ cat h2
+hi
+hello
+everyone
+[ec2-user@ip-172-31-26-32 gayathri]$ ls
+friends  gayathri  h1  h2  hi  pavani
+[ec2-user@ip-172-31-26-32 gayathri]$ cat friends
+gayathri is the believer of God. i found eternal life.joy
+she is good.
+girl
+[ec2-user@ip-172-31-26-32 gayathri]$ cat h2
+hi
+hello
+everyone
+[ec2-user@ip-172-31-26-32 gayathri]$ mv friends h2
+[ec2-user@ip-172-31-26-32 gayathri]$ cat h2
+gayathri is the believer of God. i found eternal life.joy
+she is good.
+girl
+[ec2-user@ip-172-31-26-32 gayathri]$ mv h2 friends
+[ec2-user@ip-172-31-26-32 gayathri]$ cat friends
+gayathri is the believer of God. i found eternal life.joy
+she is good.
+girl
+[ec2-user@ip-172-31-26-32 gayathri]$ ls
+friends  gayathri  h1  hi  pavani
+[ec2-user@ip-172-31-26-32 gayathri]$ pwd
+/home/ec2-user/gayathri
+[ec2-user@ip-172-31-26-32 gayathri]$
